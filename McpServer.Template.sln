@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McpServer.Template", "McpServer.Template.csproj", "{FF0AB6CC-CC7A-4E29-BDDF-CF31FEAA7F7D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GitHub", "GitHub", "{51D3D5FD-58AA-4D0D-802A-03DD4514AD11}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\build.yml = .github\workflows\build.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF0AB6CC-CC7A-4E29-BDDF-CF31FEAA7F7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF0AB6CC-CC7A-4E29-BDDF-CF31FEAA7F7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF0AB6CC-CC7A-4E29-BDDF-CF31FEAA7F7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF0AB6CC-CC7A-4E29-BDDF-CF31FEAA7F7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
