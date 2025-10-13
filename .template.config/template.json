@@ -1,0 +1,82 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Microsoft",
+  "classifications": ["Web", "MCP", "Server", "Protocol"],
+  "identity": "McpServer.Template",
+  "name": "MCP Server",
+  "shortName": "mcp-server",
+  "description": "A template for creating Model Context Protocol (MCP) servers using ASP.NET Core",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "McpServer.Template",
+  "preferNameDirectory": true,
+  "symbols": {
+    "Framework": {
+      "type": "parameter",
+      "description": "The target framework for the project.",
+      "datatype": "choice",
+      "choices": [
+        {
+          "choice": "net8.0",
+          "description": "Target net8.0"
+        }
+      ],
+      "replaces": "net8.0",
+      "defaultValue": "net8.0"
+    },
+    "Port": {
+      "type": "parameter",
+      "description": "Port number to use for the MCP server",
+      "datatype": "integer",
+      "defaultValue": "5000",
+      "replaces": "5000"
+    },
+    "ServerName": {
+      "type": "parameter",
+      "description": "The display name for the MCP server",
+      "datatype": "string",
+      "defaultValue": "My MCP Server"
+    },
+    "skipRestore": {
+      "type": "parameter",
+      "datatype": "bool",
+      "description": "If specified, skips the automatic restore of the project on create.",
+      "defaultValue": "false"
+    }
+  },
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": [
+            "**/[Bb]in/**",
+            "**/[Oo]bj/**",
+            ".template.config/**/*",
+            "**/*.filelist",
+            "**/*.user",
+            "**/*.lock.json",
+            "**/.vs/**",
+            "**/.vscode/**",
+            "**/.idea/**",
+            "**/*.sln.DotSettings.user"
+          ]
+        }
+      ]
+    }
+  ],
+  "postActions": [
+    {
+      "condition": "(!skipRestore)",
+      "description": "Restore NuGet packages required by this project.",
+      "manualInstructions": [
+        {
+          "text": "Run 'dotnet restore'"
+        }
+      ],
+      "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+      "continueOnError": true
+    }
+  ]
+}
